@@ -59,6 +59,7 @@ description: "生成符合 Skill Market 规范的 skill 包，并按 GitHub 或�
 | automation | 自动化工具 |
 | productivity | 效率工具 |
 | devops | 运维与部署 |
+| ai-teach | ai教学 |
 
 ### 当前标签表
 
