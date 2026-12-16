@@ -2,7 +2,7 @@
   "name": "skill-publish-guide",
   "displayName": "技能发布指南",
   "description": "生成符合 Skill Market 规范的 skill 包，并按 GitHub 或本地 zip 完成自动上传。",
-  "version": "2.0.0",
+  "version": "1.0.1",
   "license": "MIT",
   "category": "devops",
   "tags": ["ai", "api", "automation"],
