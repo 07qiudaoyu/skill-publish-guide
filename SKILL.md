@@ -79,7 +79,7 @@ description: "生成符合 Skill Market 规范的 skill 包，并按 GitHub 或�
 | smtp | SMTP |
 | attachment | 附件 |
 
-以上两张表取自 2026-12-16。上传前可以再查一次最新的：
+以上两张表取自 2026-12-16。上传前**必须**再查一次最新的：
 
 ```bash
 curl -s "$SERVER/api/v1/skills/All_categories"
@@ -124,6 +124,7 @@ description: "一句话说清这个技能做什么，给谁用。"
 - **大小**：zip 不超过 50MB，解压后不超过 100MB。
 - **名字一致**：`skill.json` 的 `name` 和 `SKILL.md` front matter 的 `name` 相同；两个 `description` 也要相同。
 - **分类/标签**：只用上面表里的 slug。分类不在表里会直接报错，标签不在表里会被忽略。
+- **读取表格**: 不能搞记忆读取，每次都要看是否最新的skill版本更新，导致的表格变化，禁止搞记忆。
 
 ## 上传
 
